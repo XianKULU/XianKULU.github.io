@@ -11,12 +11,12 @@ layout: default
         {{ site.title }}
       {% endif %}
     </h1>
+    <p class="desc">{{ page.subtitle }}</p>
     {% if page.social and site.data.socials %}
       <nav class="contact-links" aria-label="Contact links">
         {% include social.liquid show_labels=true %}
       </nav>
     {% endif %}
-    <p class="desc">{{ page.subtitle }}</p>
   </header>
 
   <article>
