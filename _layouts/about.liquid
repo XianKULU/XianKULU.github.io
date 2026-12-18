@@ -23,9 +23,7 @@ layout: default
 
     <div class="about-intro">{{ page.intro | markdownify }}</div>
     {% if page.job_market %}
-      <p class="job-market">
-        <strong>{{ page.job_market | escape }}</strong>
-      </p>
+      <p class="job-market">{{ page.job_market | escape }}</p>
     {% endif %}
 
     {% if page.profile %}

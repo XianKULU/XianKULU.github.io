@@ -6,7 +6,8 @@ subtitle: <a href='https://www.polyu.edu.hk/'>The Hong Kong Polytechnic Universi
 
 intro: >-
   I am a **final-year PhD candidate** in the Department of Industrial and Systems Engineering
-  at The Hong Kong Polytechnic University (PolyU), supervised by [Prof. Lik-Hang Lee](https://www.lhlee.com/) and Prof. George Q. Huang.
+  at The Hong Kong Polytechnic University (PolyU), supervised by [Prof. Lik-Hang Lee](https://www.lhlee.com/)
+  and [Prof. George Q. Huang](https://www.polyu.edu.hk/ise/people/academic-staff/george-huang/).
 job_market: >-
   I am currently on the academic job market and seeking faculty positions in
   Human–Computer Interaction, Extended Reality, and related areas.
