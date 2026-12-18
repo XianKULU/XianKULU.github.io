@@ -24,6 +24,12 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am currently a researcher at the Hong Kong Polytechnic University (PolyU) under the supervision of [Prof. Lik-Hang Lee](https://www.lhlee.com/). Prior to that, I received a M.Phil. research degree from the Hong Kong University of Science and Technology (HKUST) in the Division of Artificial Intelligence (AI), under the supervision of [Prof. Pan HUI](https://panhui.people.ust.hk/) and [Prof. Mingming Fan](https://www.mingmingfan.com/). Before I came to Hong Kong, I worked in the X-HCI lab at Xi'an Jiaotong-Liverpool University in Suzhou under the supervision of [Prof. Haining Liang](https://cma.hkust-gz.edu.cn/faculty-regular/hai-ning-liang/).
+I am a **final-year PhD candidate** in the Department of Industrial and Systems Engineering at The Hong Kong Polytechnic University (PolyU), supervised by [Prof. Lik-Hang Lee](https://www.lhlee.com/) and Prof. George Q. Huang.
 
-The research areas I am interested in are human-computer interaction, virtual reality, collaboration and haptics, and you can find all my published articles at [publications page]() and my current work in progress at [projects page](). If you are interested in my research, you can contact me by email.
+**I am currently on the academic job market and seeking faculty positions in Human–Computer Interaction, Extended Reality, and related areas.**
+
+My research focuses on **Human–Computer Interaction (HCI)**, with a particular emphasis on **Extended Reality (XR) and collaborative interaction**. I design, develop, and evaluate interactive systems that explore how people collaborate with one another in immersive environments. I am also interested in multimodal interaction and haptic feedback.
+
+Previously, I received my MPhil in Artificial Intelligence from The Hong Kong University of Science and Technology (HKUST), supervised by [Prof. Pan Hui](https://panhui.people.ust.hk/) and [Prof. Mingming Fan](https://www.mingmingfan.com/). Prior to joining HKUST, I worked in the X-HCI Lab at Xi’an Jiaotong-Liverpool University (XJTLU) in Suzhou under the supervision of [Prof. Haining Liang](https://cma.hkust-gz.edu.cn/faculty-regular/hai-ning-liang/).
+
+You can find more details about my research on my [publications page]({{ '/publications/' | relative_url }}). If you are interested in my work or potential collaborations, please feel free to <a href="mailto:{{ site.data.socials.email | encode_email }}">contact me</a>.
