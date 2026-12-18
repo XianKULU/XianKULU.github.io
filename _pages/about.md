@@ -2,10 +2,16 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='https://www.polyu.edu.hk/'>The Hong Kong Polytechnic University</a>. Hung Hom, Kowloon, Hong Kong.
+subtitle: <a href='https://www.polyu.edu.hk/'>The Hong Kong Polytechnic University</a> <span>Hung Hom, Kowloon, Hong Kong</span>
+
+intro: >-
+  I am a **final-year PhD candidate** in the Department of Industrial and Systems Engineering
+  at The Hong Kong Polytechnic University (PolyU), supervised by [Prof. Lik-Hang Lee](https://www.lhlee.com/) and Prof. George Q. Huang.
+job_market: >-
+  I am currently on the academic job market and seeking faculty positions in
+  Human–Computer Interaction, Extended Reality, and related areas.
 
 profile:
-  align: right
   image: xian.png
   image_circular: false # crops the image to make it circular
   more_info:
@@ -23,10 +29,6 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
-
-I am a **final-year PhD candidate** in the Department of Industrial and Systems Engineering at The Hong Kong Polytechnic University (PolyU), supervised by [Prof. Lik-Hang Lee](https://www.lhlee.com/) and Prof. George Q. Huang.
-
-**I am currently on the academic job market and seeking faculty positions in Human–Computer Interaction, Extended Reality, and related areas.**
 
 My research focuses on **Human–Computer Interaction (HCI)**, with a particular emphasis on **Extended Reality (XR) and collaborative interaction**. I design, develop, and evaluate interactive systems that explore how people collaborate with one another in immersive environments. I am also interested in multimodal interaction and haptic feedback.
 
